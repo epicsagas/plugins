@@ -72,6 +72,16 @@
         "url": "https://github.com/epicsagas/plugin-forge.git"
       },
       "description": "Multi-host plugin manager (Claude Code · Codex · agy · hermes · grok). Scaffold, doctor, install-validate, and publish plugins using the manifest pattern established by toefl-prep and byoh."
+    },
+    {
+      "name": "lead-scorer-outreach",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nymphar-ai/lead-scorer-plugin.git",
+        "path": "plugins/lead-scorer-outreach",
+        "sha": "466f8005185bf2b3d2c2374ed349e2d2b78a9020"
+      },
+      "description": "32 workflow skills and the OAuth Lead Scorer MCP for market monitoring, LinkedIn scheduling, prospect scoring, outreach, and opportunity tracking."
     }
   ]
 }
