@@ -107,6 +107,20 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "revenue-scout",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/akii-technologies/revenue-scout-plugins.git",
+        "path": "./openai/revenue-scout",
+        "sha": "763181955d70c74b10e377184d2b6281219f8f5c"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Marketing"
     }
   ]
 }
