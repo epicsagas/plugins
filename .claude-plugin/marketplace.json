@@ -72,6 +72,16 @@
         "url": "https://github.com/epicsagas/plugin-forge.git"
       },
       "description": "Multi-host plugin manager (Claude Code · Codex · agy · hermes · grok). Scaffold, doctor, install-validate, and publish plugins using the manifest pattern established by toefl-prep and byoh."
+    },
+    {
+      "name": "revenue-scout",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/akii-technologies/revenue-scout-plugins.git",
+        "path": "plugins/revenue-scout",
+        "sha": "763181955d70c74b10e377184d2b6281219f8f5c"
+      },
+      "description": "Find public buying signals and work with qualified lead evidence in Revenue Scout. Connect to the hosted Revenue Scout MCP with OAuth."
     }
   ]
 }
